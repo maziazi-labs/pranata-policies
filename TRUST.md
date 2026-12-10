@@ -3,7 +3,7 @@
 **Publisher:** Maziazi Labs
 **Applies to:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud)
 
-> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from the plain non-claims of §8 — that we have not been audited, and that we have no bug-bounty programme.
+> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from the plain non-claims of §8 — that we have not been audited, that we have no bug-bounty programme, and that we have no standing access to your site.
 >
 > | Field | Value |
 > |---|---|
@@ -40,7 +40,7 @@ The detail is in §5, §6, §9 and §12 of the [Privacy Policy](PRIVACY.md).
 
 ## 3. Who else can see the data
 
-The detail is in §9 of the [Privacy Policy](PRIVACY.md) — this is its table, with the row of the publisher shortened, because §2 and §8 say the rest of it.
+The detail is in §9 of the [Privacy Policy](PRIVACY.md) — this is its table, with the row of the publisher shortened: this page says the rest of it, at §2 (no copy with us) and §8 (no standing access).
 
 | Who | What they see | Why |
 |---|---|---|
@@ -72,7 +72,7 @@ The detail is in §6, §7 and §10 of the [Privacy Policy](PRIVACY.md) and in §
 
 - **An unavailable check reports `unknown`, never a pass**, and never invents a result.
 - **The merge check reads one stored value and nothing else** — no model, no outside call, no database query — so the answer on the merge path is the same every time and cannot change because a network call failed.
-- **A destructive action takes two clicks**: a Lead proposes, then confirms — that is how the two actions of the decision dialog work. The assign of a bug in Jira is one press instead, and the write is done with the presser's own permissions, not with the app's (§7 of the [Privacy Policy](PRIVACY.md)).
+- **A destructive action takes two clicks**: a Lead proposes, then confirms. What the app writes to Jira is written by the person who presses the button, with their own permissions (§7 of the [Privacy Policy](PRIVACY.md)).
 - **Without an AI allowance, the AI part of the check reports `unknown` or `skipped`, with the reason** — the deterministic layer involves no model.
 
 ## 6. How long the data lives

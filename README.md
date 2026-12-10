@@ -18,13 +18,15 @@ The platform does not allow one app to hold a pull request scope and a site scop
 | [PRIVACY.md](PRIVACY.md) | The Privacy Policy of both apps | *Privacy policy* field of the console, and the *Privacy and security* tab of the Marketplace listing |
 | [TERMS.md](TERMS.md) | The Terms of Service / End User License Agreement of both apps | *Terms of service* field of the console, and the *End User License Agreement* field of the Marketplace listing |
 | [SUPPORT.md](SUPPORT.md) | Where to reach a human, and what the support commitment is | *Customer support contact* field of the console, and *partner support information* of the Marketplace listing |
+| [TRUST.md](TRUST.md) | The trust centre: where the code runs, where the data lives, who else sees it, and how to report a vulnerability | *Trust centre link* field of the vendor profile in the Marketplace console |
 
-The three URLs to paste, once the documents are on `main`:
+The four URLs to paste, once the documents are on `main`:
 
 ```
 https://github.com/maziazi-labs/pranata-policies/blob/main/PRIVACY.md
 https://github.com/maziazi-labs/pranata-policies/blob/main/TERMS.md
 https://github.com/maziazi-labs/pranata-policies/blob/main/SUPPORT.md
+https://github.com/maziazi-labs/pranata-policies/blob/main/TRUST.md
 ```
 
 The vendor details the console and the listing need are the same for both apps:

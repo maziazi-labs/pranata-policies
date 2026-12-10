@@ -47,11 +47,11 @@ The detail is in §9 of the [Privacy Policy](PRIVACY.md) — the table below and
 | **Atlassian** | Everything, because it hosts the runtime, the storage and the model | It is the platform the app runs on; Atlassian's own terms apply to it |
 | **Your site administrators** | The scopes you granted, the data in your site's database, and the app's log entries | They administer the site the app is installed on |
 | **The people who use the product** | The check, the reading guide, the radar, the brief and the panel | That is the product |
-| **Us** | The data that is in your site, **only to the extent we can reach it** — which is to say: we do not have a copy of it, and we do not have standing access to your site | We are the publisher, not the host |
+| **Us** | The data that is in your site, **only to the extent we can reach it** — we have no standing access to your site | We are the publisher, not the host |
 
 The only way we can look at anything is if you, or your administrator, asks us to look at something specific in order to fix a problem — and that access is granted by you, for that purpose, in your site.
 
-We do not sell, rent or trade the data. We do not use it for advertising, and we do not use it to train any model of ours. We do not share it with third parties for their own purposes.
+We do not sell, rent or trade the data, we do not use it for advertising, we do not use it to train any model of ours, and we do not share it with third parties for their own purposes — §9 of the [Privacy Policy](PRIVACY.md) says the same in its own words.
 
 ## 4. What the apps ask for
 
@@ -86,7 +86,7 @@ The database rows are the other way round — there is **no automatic expiry**: 
 
 ## 7. Reporting a vulnerability
 
-The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md) — §1 carries the response times we give for a support request, and §5 what we promise for a security report, which has no separate time of its own.
+The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md), and in the table at the top of it — §1 carries the response times we give for a support request, §5 what we promise for a security report, and the table the security contact.
 
 **The security contact is the one in the table above** — please write to that address directly, and do not open a public issue for the report.
 

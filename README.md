@@ -57,7 +57,7 @@ These documents live in a Git repository, so their history is public: every chan
 
 ## Contact
 
-The vendor of both apps is **Maziazi Labs**. The support contact and the postal address are in [SUPPORT.md](SUPPORT.md); the privacy contact is in the [Privacy Policy](PRIVACY.md).
+The vendor of both apps is **Maziazi Labs**. The support contact and the postal address are in [SUPPORT.md](SUPPORT.md); the privacy contact is in [PRIVACY.md](PRIVACY.md), §15.
 
 ## The product itself
 

@@ -3,7 +3,7 @@
 **Publisher:** Maziazi Labs
 **Applies to:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud)
 
-> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from the plain non-claims of §8 — that we have not been audited, and that we have no bug-bounty programme. §8's third bullet, that we have no standing access to your site, is §9 of the Privacy Policy.
+> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from the plain non-claims of §8 — that we have not been audited, and that we have no bug-bounty programme — and the one write the Privacy Policy and the Terms of Service describe differently, which §5 marks. §8's third bullet, that we have no standing access to your site, is §9 of the Privacy Policy.
 >
 > | Field | Value |
 > |---|---|
@@ -22,9 +22,9 @@
 
 The detail is in §1, §9 and §10 of the [Privacy Policy](PRIVACY.md) and in §9 of the [Terms of Service](TERMS.md).
 
-**Inside Atlassian Cloud.** Both apps are built on Atlassian Forge, which runs the app **on Atlassian's own infrastructure** (`Runs on Atlassian`). They declare **no external egress at all**: the platform itself checks that no request leaves Atlassian, and the apps are written so that a single line of code cannot reach a host of ours. There is no other third-party service in the product either.
+**Inside Atlassian Cloud.** Both apps are built on Atlassian Forge, which runs the app **on Atlassian's own infrastructure** (`Runs on Atlassian`). They declare **no external egress at all**: the platform itself checks that no request leaves Atlassian, and the apps are built so that a single line of code cannot talk to a host of ours. There is no other third-party service in the product either.
 
-The storage is Atlassian's too, and it inherits Atlassian's encryption, access control and audit.
+**Transport and storage are Atlassian's**: the app inherits the encryption, access control and audit of the Atlassian platform it runs on.
 
 ## 2. Where the data lives
 
@@ -35,7 +35,7 @@ The detail is in §1, §5, §6, §8, §9 and §12 of the [Privacy Policy](PRIVAC
 | The runtime of both apps | Atlassian's infrastructure, inside your site's region |
 | The key-value store (the pull request app) | Your Atlassian site |
 | The database (one per app; the two are not shared) | Your Atlassian site |
-| The AI model call | The platform's own interface — the content that is sent stays inside Atlassian. §6 of the Privacy Policy says what is sent to the model and what is not |
+| The AI model call | Atlassian's own platform interface (`@forge/llm`) — no model provider of ours is involved, and the content that is sent stays inside Atlassian. §6 of the Privacy Policy says what is sent to the model and what is not |
 | A copy with us | **None** |
 
 ## 3. Who else can see the data
@@ -75,14 +75,14 @@ The detail is in §6, §7 and §10 of the [Privacy Policy](PRIVACY.md) and in §
 - **An unavailable check reports `unknown`, never a pass**, and never invents a result.
 - **The merge check reads one stored value and nothing else** — no model, no external call, no database query — so the answer on the merge path is the same every time and cannot change because a network call failed.
 - **A destructive action takes two clicks**: a Lead proposes, then confirms (§10 of the [Privacy Policy](PRIVACY.md)).
-- **The assign of a bug in Jira is performed with the presser's own permissions** (§7 of the [Privacy Policy](PRIVACY.md)).
+- **The assign of a bug in Jira is performed with the presser's own permissions** (§7 of the [Privacy Policy](PRIVACY.md)) — the assign is the one write the two documents describe differently: §7 of the Privacy Policy describes it as a single press by the person who pressed the button, while §6.4 of the [Terms of Service](TERMS.md) asks for two steps for every action that changes something visible to other people. §7 of the Privacy Policy is the one that describes the assign.
 - **Without an AI allowance, the AI part of the check reports `unknown` or `skipped`, with the reason** — the deterministic layer involves no model.
 
 ## 6. How long the data lives
 
 The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather than reassuring. The cached AI answers and the cached reading guides expire after **7 days**, the "answer was cut off" marker after **1 hour**, the index of open pull requests after **30 days**, and the state, the files and the reminders of one pull request live until that pull request is merged or declined. §8 carries the retention table.
 
-The database rows are the other way round — they **do not expire by themselves**. Two paths make them go: **uninstalling the app**, which removes its storage from the site, and **asking us**, if you want the rows gone but the app to stay — we delete the rows of a pull request, of a repository, or of the whole installation.
+The database rows are the other way round — there is **no automatic expiry**: the apps do not delete these rows on their own. Two paths make them go: **uninstalling the app**, which removes its storage from the site, and **asking us**, if you want the rows gone but the app to stay — we delete the rows of a pull request, of a repository, or of the whole installation.
 
 ## 7. Reporting a vulnerability
 

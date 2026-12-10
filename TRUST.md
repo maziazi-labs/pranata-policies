@@ -28,7 +28,7 @@ The storage is Atlassian's too, and it inherits Atlassian's encryption, access c
 
 ## 2. Where the data lives
 
-The detail is in §5, §6, §9 and §12 of the [Privacy Policy](PRIVACY.md).
+The detail is in §1, §5, §6, §8, §9 and §12 of the [Privacy Policy](PRIVACY.md).
 
 | What | Where |
 |---|---|
@@ -40,14 +40,14 @@ The detail is in §5, §6, §9 and §12 of the [Privacy Policy](PRIVACY.md).
 
 ## 3. Who else can see the data
 
-The detail is in §9 of the [Privacy Policy](PRIVACY.md) — this is its table, with the row of the publisher shortened: this page says the rest of it, at §2 (no copy with us) and §8 (no standing access).
+The detail is in §9 of the [Privacy Policy](PRIVACY.md) — this is its table, with the row of the publisher shortened: this page says the rest of it, at §2 (no copy with us), at §8 (no standing access), and in the sentence under the table (how far we reach).
 
 | Who | What they see | Why |
 |---|---|---|
 | **Atlassian** | Everything, because it hosts the runtime, the storage and the model | It is the platform the app runs on; Atlassian's own terms apply to it |
 | **Your site administrators** | The scopes you granted, the data in your site's database, and the app's log entries | They administer the site the app is installed on |
 | **The people who use the product** | The check, the reading guide, the radar, the brief and the panel | That is the product |
-| **Us** | The data that is in your site, **only to the extent we can reach it** | We are the publisher, not the host |
+| **Us** | The data that is in your site | We are the publisher, not the host |
 
 The only way we can look at anything is if you, or your administrator, asks us to look at something specific in order to fix a problem — and that access is granted by you, for that purpose, in your site.
 
@@ -62,18 +62,18 @@ The detail is in §3 and §4 of the [Privacy Policy](PRIVACY.md) and in §2.2 of
 | App | The scopes it holds | What it does not have |
 |---|---|---|
 | **Pranata Bitbucket** | `read:pullrequest:bitbucket`, `write:pullrequest:bitbucket`, `read:repository:bitbucket`, `storage:app` | Any Jira or Confluence scope — it reads no Jira and no Confluence data at all |
-| **Pranata** | `read:jira-work`, `write:jira-work`, `read:page:confluence`, `read:graph:issue:jira`, `read:graph:team:atlassian`, `storage:app` | Any Bitbucket scope — it cannot read your pull requests |
+| **Pranata** | `read:jira-work`, `write:jira-work`, `read:page:confluence`, the two Teamwork Graph scopes `read:graph:issue:jira` and `read:graph:team:atlassian`, and `storage:app` | Any Bitbucket scope — it cannot read your pull requests |
 
 The surfaces each app appears on are in §2.2 of the [Terms of Service](TERMS.md): for the pull request app, the check panel, the card, the decision dialog, the overlap radar, the stale-pull-request reminder, the custom merge check, the Atlassian Rovo agent and the MCP tools; for the site app, the Bug Trace panel and the PR Criteria Brief panel on a Jira issue, plus one read-only Atlassian MCP tool.
 
-The Teamwork Graph scopes are the two the site app holds on top of the Jira and Confluence ones. When they are not granted, or when the graph is unavailable, the app **falls back to reading Jira directly** and **says so in its answer** — it never pretends the answer came from the graph.
+When the Teamwork Graph scopes are not granted, or when the graph is unavailable, the app **falls back to reading Jira directly** and **says so in its answer** — it never pretends the answer came from the graph.
 
 ## 5. How the product behaves when something is missing
 
 The detail is in §6, §7 and §10 of the [Privacy Policy](PRIVACY.md) and in §6 and §7 of the [Terms of Service](TERMS.md).
 
 - **An unavailable check reports `unknown`, never a pass**, and never invents a result.
-- **The merge check reads one stored value and nothing else** — no model, no outside call, no database query — so the answer on the merge path is the same every time and cannot change because a network call failed.
+- **The merge check reads one stored value and nothing else** — no model, no external call, no database query — so the answer on the merge path is the same every time and cannot change because a network call failed.
 - **A destructive action takes two clicks**: a Lead proposes, then confirms (§6.4 of the [Terms of Service](TERMS.md)).
 - **The assign of a bug in Jira is performed with the presser's own permissions** (§7 of the [Privacy Policy](PRIVACY.md)).
 - **Without an AI allowance, the AI part of the check reports `unknown` or `skipped`, with the reason** — the deterministic layer involves no model.
@@ -86,7 +86,7 @@ The database rows are the other way round — they **do not expire by themselves
 
 ## 7. Reporting a vulnerability
 
-The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md). The response times of §1 of that page are the ones in the table above: that is our commitment for a support request, counted from the moment the request reaches us, in WIB. §5 of that page sets no separate time for a security report.
+The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md). The response times of §1 of that page are the ones in the table above: that is our commitment for a support request, counted from the moment the request reaches us, in WIB.
 
 **The security contact is the one in the table above** — please write to that address directly, and do not open a public issue for the report.
 

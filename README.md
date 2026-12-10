@@ -32,7 +32,7 @@ The vendor details the console and the listing need are the same for both apps:
 | Field | Value |
 |---|---|
 | Support contact | maziazidev@gmail.com |
-| Postal address | Maziazi Labs, Jakarta, Indonesia |
+| Postal address | Maziazi Labs, Yogyakarta, Indonesia |
 | Support hours | Monday to Friday, 08:00–17:00 WIB (UTC+7) |
 | Response time | 2 business days (1 business day for a severity-1 issue) |
 

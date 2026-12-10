@@ -11,9 +11,9 @@
 > |---|---|
 > | Legal entity | Maziazi Labs |
 > | Governing law | The laws of the Republic of Indonesia |
-> | Courts / arbitration | The courts of Jakarta, Indonesia |
+> | Courts / arbitration | The courts of Yogyakarta, Indonesia |
 > | Support contact | maziazidev@gmail.com |
-> | Postal address | Maziazi Labs, Jakarta, Indonesia |
+> | Postal address | Maziazi Labs, Yogyakarta, Indonesia |
 
 ---
 
@@ -192,7 +192,7 @@ The apps depend on **Atlassian**: its runtime, its storage, its APIs, its AI fea
 
 **16.1 Governing law.** These terms are governed by the laws of the Republic of Indonesia, without regard to its conflict-of-law rules.
 
-**16.2 Disputes.** The courts of Jakarta, Indonesia have exclusive jurisdiction over any dispute arising out of these terms. **If you are a consumer, this does not take away rights you have under the mandatory law of your country of residence** — you may bring proceedings in the courts there.
+**16.2 Disputes.** The courts of Yogyakarta, Indonesia have exclusive jurisdiction over any dispute arising out of these terms. **If you are a consumer, this does not take away rights you have under the mandatory law of your country of residence** — you may bring proceedings in the courts there.
 
 **16.3 Notices.** Notices to us go to the support address in [SUPPORT.md](SUPPORT.md). Notices to you are given through the Atlassian console, the app's own surfaces, or the email address of your Atlassian account administrator.
 
@@ -214,6 +214,6 @@ The apps depend on **Atlassian**: its runtime, its storage, its APIs, its AI fea
 |---|---|
 | Publisher | Maziazi Labs |
 | Support | maziazidev@gmail.com |
-| Postal address | Maziazi Labs, Jakarta, Indonesia |
+| Postal address | Maziazi Labs, Yogyakarta, Indonesia |
 
 Read the [Privacy Policy](PRIVACY.md) as well: it says what the apps read, what they store, and how long they keep it.

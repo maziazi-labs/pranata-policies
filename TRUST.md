@@ -40,7 +40,7 @@ The detail is in §1, §5, §6, §8, §9 and §12 of the [Privacy Policy](PRIVAC
 
 ## 3. Who else can see the data
 
-The detail is in §9 of the [Privacy Policy](PRIVACY.md) — this is its table, with its closing paragraph under it.
+The detail is in §9 of the [Privacy Policy](PRIVACY.md) — the table below and the paragraphs under it are its own.
 
 | Who | What they see | Why |
 |---|---|---|
@@ -51,7 +51,7 @@ The detail is in §9 of the [Privacy Policy](PRIVACY.md) — this is its table, 
 
 The only way we can look at anything is if you, or your administrator, asks us to look at something specific in order to fix a problem — and that access is granted by you, for that purpose, in your site.
 
-We do not sell, rent or trade the data. We do not use it for advertising, and we do not use it to train any model of ours.
+We do not sell, rent or trade the data. We do not use it for advertising, and we do not use it to train any model of ours. We do not share it with third parties for their own purposes.
 
 ## 4. What the apps ask for
 
@@ -74,13 +74,13 @@ The detail is in §6, §7 and §10 of the [Privacy Policy](PRIVACY.md) and in §
 
 - **An unavailable check reports `unknown`, never a pass**, and never invents a result.
 - **The merge check reads one stored value and nothing else** — no model, no external call, no database query — so the answer on the merge path is the same every time and cannot change because a network call failed.
-- **A destructive action takes two clicks**: a Lead proposes, then confirms (§6.4 of the [Terms of Service](TERMS.md)).
+- **A destructive action takes two clicks**: a Lead proposes, then confirms (§10 of the [Privacy Policy](PRIVACY.md)).
 - **The assign of a bug in Jira is performed with the presser's own permissions** (§7 of the [Privacy Policy](PRIVACY.md)).
 - **Without an AI allowance, the AI part of the check reports `unknown` or `skipped`, with the reason** — the deterministic layer involves no model.
 
 ## 6. How long the data lives
 
-The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather than reassuring. The cached AI answers and the cached reading guides expire after **7 days**, the index of open pull requests after **30 days**, and the state, the files and the reminders of one pull request live until that pull request is merged or declined. §8 carries the full table, with the period of every record.
+The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather than reassuring. The cached AI answers and the cached reading guides expire after **7 days**, the index of open pull requests after **30 days**, and the state, the files and the reminders of one pull request live until that pull request is merged or declined. §8 carries the retention table.
 
 The database rows are the other way round — they **do not expire by themselves**. Two paths make them go: **uninstalling the app**, which removes its storage from the site, and **asking us**, if you want the rows gone but the app to stay — we delete the rows of a pull request, of a repository, or of the whole installation.
 

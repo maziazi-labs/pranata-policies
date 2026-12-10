@@ -3,7 +3,7 @@
 **Publisher:** Maziazi Labs
 **Applies to:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud)
 
-> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from the plain non-claims of §8 — that we have not been audited, that we have no bug-bounty programme, and that we have no standing access to your site, which is §9 of the Privacy Policy — and the one write the Privacy Policy and the Terms of Service describe differently, which §5 marks.
+> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from the two plain non-claims of §8 — that we have not been audited, and that we have no bug-bounty programme — and the one write the Privacy Policy and the Terms of Service describe differently, which §5 marks.
 >
 > | Field | Value |
 > |---|---|
@@ -28,12 +28,12 @@ The detail is in §1, §9 and §10 of the [Privacy Policy](PRIVACY.md) and in §
 
 ## 2. Where the data lives
 
-The detail is in §1, §5, §6, §8, §9 and §12 of the [Privacy Policy](PRIVACY.md).
+The detail is in §1, §3, §5, §6, §8, §9 and §12 of the [Privacy Policy](PRIVACY.md).
 
 | What | Where |
 |---|---|
 | The runtime of both apps | Atlassian's infrastructure, inside your site's region |
-| The key-value store (the pull request app) | Your Atlassian site |
+| The key-value store (one per app) | Your Atlassian site |
 | The database (one per app; the two are not shared) | Your Atlassian site |
 | The AI model call | Atlassian's own platform interface (`@forge/llm`) — no model provider of ours is involved, and the content that is sent stays inside Atlassian. §6 of the Privacy Policy says what is sent to the model and what is not |
 | A copy with us | **None** |
@@ -47,7 +47,7 @@ The detail is in §9 of the [Privacy Policy](PRIVACY.md) — the table below and
 | **Atlassian** | Everything, because it hosts the runtime, the storage and the model | It is the platform the app runs on; Atlassian's own terms apply to it |
 | **Your site administrators** | The scopes you granted, the data in your site's database, and the app's log entries | They administer the site the app is installed on |
 | **The people who use the product** | The check, the reading guide, the radar, the brief and the panel | That is the product |
-| **Us** | The data that is in your site, **only to the extent we can reach it** — we have no standing access to your site | We are the publisher, not the host |
+| **Us** | The data that is in your site, **only to the extent we can reach it** | We are the publisher, not the host |
 
 The only way we can look at anything is if you, or your administrator, asks us to look at something specific in order to fix a problem — and that access is granted by you, for that purpose, in your site.
 
@@ -100,11 +100,11 @@ We will acknowledge the report, tell you what we believe about it, and keep you 
 
 ## 8. What we do not claim
 
-Three plain non-claims, stated here so that this page answers on its own:
+Three plain non-claims:
 
 - **We have not been audited.** We hold no SOC 2 report, no ISO 27001 certificate and no penetration-test report, and we claim no certification we have not been audited for.
 - **We have no bug-bounty programme.** There is no scope, no reward table and no legal safe harbour we could offer today. A report is still read and answered the way §7 describes.
-- **We have no standing access to your site.**
+- **We have no standing access to your site** (§9 of the [Privacy Policy](PRIVACY.md)).
 
 ## 9. The documents behind this page
 

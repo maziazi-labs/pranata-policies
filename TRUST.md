@@ -14,7 +14,7 @@
 > | Support hours | Monday to Friday, 08:00–17:00 WIB (UTC+7) |
 > | Response time for a support request | 2 business days for a normal request; 1 business day for a severity-1 issue (the product is unusable) |
 >
-> The security and support contacts, the postal address, the hours and the response times above are the ones on the [Support page](SUPPORT.md); the privacy contact is §15 of the [Privacy Policy](PRIVACY.md). They are repeated here so that this page answers on its own.
+> The security and support contacts, the postal address, the hours and the response times above are the ones on the [Support page](SUPPORT.md); the privacy contact is §15 of the [Privacy Policy](PRIVACY.md). They are repeated here so that this page answers on its own. The response times are our commitment for a support request, counted from the moment the request reaches us, in WIB.
 
 ---
 
@@ -80,13 +80,13 @@ The detail is in §6, §7 and §10 of the [Privacy Policy](PRIVACY.md) and in §
 
 ## 6. How long the data lives
 
-The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather than reassuring. The cached AI answers and the cached reading guides expire after **7 days**, the index of open pull requests after **30 days**, and the state, the files and the reminders of one pull request live until that pull request is merged or declined. §8 carries the retention table.
+The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather than reassuring. The cached AI answers and the cached reading guides expire after **7 days**, the "answer was cut off" marker after **1 hour**, the index of open pull requests after **30 days**, and the state, the files and the reminders of one pull request live until that pull request is merged or declined. §8 carries the retention table.
 
 The database rows are the other way round — they **do not expire by themselves**. Two paths make them go: **uninstalling the app**, which removes its storage from the site, and **asking us**, if you want the rows gone but the app to stay — we delete the rows of a pull request, of a repository, or of the whole installation.
 
 ## 7. Reporting a vulnerability
 
-The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md). The response times of §1 of that page are the ones in the table above: that is our commitment for a support request, counted from the moment the request reaches us, in WIB.
+The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md) — §1 carries the response times, and §5 what we promise for a security report.
 
 **The security contact is the one in the table above** — please write to that address directly, and do not open a public issue for the report.
 
@@ -100,7 +100,7 @@ We will acknowledge the report, tell you what we believe about it, and keep you 
 
 ## 8. What we do not claim
 
-Three plain non-claims, repeated here so that this page answers on its own:
+Three plain non-claims, stated here so that this page answers on its own:
 
 - **We have not been audited.** We hold no SOC 2 report, no ISO 27001 certificate and no penetration-test report, and we claim no certification we have not been audited for.
 - **We have no bug-bounty programme.** There is no scope, no reward table and no legal safe harbour we could offer today. A report is still read and answered the way §7 describes.

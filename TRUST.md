@@ -28,7 +28,7 @@ The detail is in §1, §9 and §10 of the [Privacy Policy](PRIVACY.md) and in §
 
 ## 2. Where the data lives
 
-The detail is in §1, §3, §5, §6, §8, §9 and §12 of the [Privacy Policy](PRIVACY.md).
+The detail is in §1, §3, §5, §6, §9 and §12 of the [Privacy Policy](PRIVACY.md).
 
 | What | Where |
 |---|---|
@@ -86,7 +86,7 @@ The database rows are the other way round — there is **no automatic expiry**: 
 
 ## 7. Reporting a vulnerability
 
-The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md) — the table carries the security contact, §1 the response times, §3 what to include, and §5 what we promise for a security report.
+The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md), and in the contact table at the top of it — the table carries the security contact, §1 the response times, §3 what to include, and §5 what we promise for a security report.
 
 **The security contact is the one in the table above** — please write to that address directly, and do not open a public issue for the report.
 

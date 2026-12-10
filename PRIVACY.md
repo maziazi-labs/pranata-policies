@@ -96,8 +96,8 @@ All of it is stored in **your** Atlassian site, in the platform's own key-value 
 | `pr:{repo}:{id}:lastLlmRunAt`, `…:claim`, `…:takeover:*` | Which run of the analysis is the last one, and which run currently owns the answer | Deleted with the pull request; the claim is released when the run ends |
 | `pr:{repo}:{id}:staleReminder` | The moment the one stale reminder was sent | Deleted with the pull request |
 | `openpr:{repo}:{id}` | One entry per open pull request, so the hourly sweep knows what to look at | **30 days** |
-| `watch:open-pr-manifest` | The list of the keys of the index above | Until the pull requests it names are gone |
-| `watch:open-pr-state` | What the Watch module knows about that list | Same |
+| `watch:open-pr-manifest` | The list of the keys of the index above | **30 days** |
+| `watch:open-pr-state` | What the Watch module knows about that list | **30 days** |
 | `audit:{hash}:{hash}` | The cached answer of the AI review: the findings, the paths that were dropped, whether the coverage moved | **7 days** |
 | `guide:{hash}` | The cached reading guide | **7 days** |
 | `cutoff:{hash}:{hash}` | A marker that says "the model's answer was cut off", so the same truncated answer is not paid for twice | **1 hour** |
@@ -171,7 +171,7 @@ The app **never merges a pull request**, never approves anything on its own, and
 |---|---|
 | Cached AI answers and cached reading guides | 7 days |
 | The "answer was cut off" marker | 1 hour |
-| The index of open pull requests | 30 days per entry |
+| The index of open pull requests | 30 days — the entries, the list that names them, and the state that describes the list |
 | The state, files and reminders of one pull request | Until that pull request is merged or declined, then deleted |
 | **The database rows (`pr_ownership`, `pr_ownership_file`, `delivery_event`, `file_bug_history`)** | **There is no automatic expiry.** They stay in your site's database until you ask us to delete them, or until the app is uninstalled from the site. |
 

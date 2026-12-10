@@ -19,6 +19,23 @@ The platform does not allow one app to hold a pull request scope and a site scop
 | [TERMS.md](TERMS.md) | The Terms of Service / End User License Agreement of both apps | *Terms of service* field of the console, and the *End User License Agreement* field of the Marketplace listing |
 | [SUPPORT.md](SUPPORT.md) | Where to reach a human, and what the support commitment is | *Customer support contact* field of the console, and *partner support information* of the Marketplace listing |
 
+The three URLs to paste, once the documents are on `main`:
+
+```
+https://github.com/maziazi-labs/pranata-policies/blob/main/PRIVACY.md
+https://github.com/maziazi-labs/pranata-policies/blob/main/TERMS.md
+https://github.com/maziazi-labs/pranata-policies/blob/main/SUPPORT.md
+```
+
+The vendor details the console and the listing need are the same for both apps:
+
+| Field | Value |
+|---|---|
+| Support contact | maziazidev@gmail.com |
+| Postal address | Maziazi Labs, Jakarta, Indonesia |
+| Support hours | Monday to Friday, 08:00–17:00 WIB (UTC+7) |
+| Response time | 2 business days (1 business day for a severity-1 issue) |
+
 ## One set of documents, or two?
 
 **One set, with one section per app.** The reasons are practical, not cosmetic:

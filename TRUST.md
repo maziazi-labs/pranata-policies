@@ -3,7 +3,7 @@
 **Publisher:** Maziazi Labs
 **Applies to:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud)
 
-> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from the plain non-claims of §8 — that we have not been audited, that we have no bug-bounty programme, and that we have no standing access to your site.
+> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from the plain non-claims of §8 — that we have not been audited, and that we have no bug-bounty programme. §8's third bullet, that we have no standing access to your site, is §9 of the Privacy Policy.
 >
 > | Field | Value |
 > |---|---|
@@ -40,14 +40,14 @@ The detail is in §1, §5, §6, §8, §9 and §12 of the [Privacy Policy](PRIVAC
 
 ## 3. Who else can see the data
 
-The detail is in §9 of the [Privacy Policy](PRIVACY.md) — this is its table, with the row of the publisher shortened: this page says the rest of it, at §2 (no copy with us), at §8 (no standing access), and in the sentence under the table (how far we reach).
+The detail is in §9 of the [Privacy Policy](PRIVACY.md) — this is its table, with its closing paragraph under it.
 
 | Who | What they see | Why |
 |---|---|---|
 | **Atlassian** | Everything, because it hosts the runtime, the storage and the model | It is the platform the app runs on; Atlassian's own terms apply to it |
 | **Your site administrators** | The scopes you granted, the data in your site's database, and the app's log entries | They administer the site the app is installed on |
 | **The people who use the product** | The check, the reading guide, the radar, the brief and the panel | That is the product |
-| **Us** | The data that is in your site | We are the publisher, not the host |
+| **Us** | The data that is in your site, **only to the extent we can reach it** — which is to say: we do not have a copy of it, and we do not have standing access to your site | We are the publisher, not the host |
 
 The only way we can look at anything is if you, or your administrator, asks us to look at something specific in order to fix a problem — and that access is granted by you, for that purpose, in your site.
 

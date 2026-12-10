@@ -18,7 +18,7 @@ The platform does not allow one app to hold a pull request scope and a site scop
 | [PRIVACY.md](PRIVACY.md) | The Privacy Policy of both apps | *Privacy policy* field of the console, and the *Privacy and security* tab of the Marketplace listing |
 | [TERMS.md](TERMS.md) | The Terms of Service / End User License Agreement of both apps | *Terms of service* field of the console, and the *End User License Agreement* field of the Marketplace listing |
 | [SUPPORT.md](SUPPORT.md) | Where to reach a human, and what the support commitment is | *Customer support contact* field of the console, and *partner support information* of the Marketplace listing |
-| [TRUST.md](TRUST.md) | The trust centre: where the code runs, where the data lives, who else sees it, what the apps ask for, what happens when something is missing, how long the data lives, and how to report a vulnerability | *Trust centre link* field of the vendor profile in the Marketplace console — the console writes it *Trust center link* |
+| [TRUST.md](TRUST.md) | The trust centre: where the code runs, where the data lives, who else sees it, what the apps ask for, what happens when something is missing, how long the data lives, and how to report a vulnerability | *Trust centre link* field of the vendor profile in the Marketplace console — the console writes it *Trust center link* — and the same field on the Marketplace listing |
 
 The four URLs to paste, once the documents are on `main`:
 

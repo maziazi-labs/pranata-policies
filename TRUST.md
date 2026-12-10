@@ -3,7 +3,7 @@
 **Publisher:** Maziazi Labs
 **Applies to:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud)
 
-> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from the two plain non-claims of §8 — that we have not been audited, and that we have no bug-bounty programme — and the one write the Privacy Policy and the Terms of Service describe differently, which §5 marks.
+> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from §8's three non-claims, of which the third is §9 of the Privacy Policy, and the one write the Privacy Policy and the Terms of Service describe differently, which §5 marks.
 >
 > | Field | Value |
 > |---|---|
@@ -40,7 +40,7 @@ The detail is in §1, §3, §5, §6, §8, §9 and §12 of the [Privacy Policy](P
 
 ## 3. Who else can see the data
 
-The detail is in §9 of the [Privacy Policy](PRIVACY.md) — the table below and the paragraphs under it are its own.
+The detail is in §9 of the [Privacy Policy](PRIVACY.md) — the table below and the paragraphs under it come from it.
 
 | Who | What they see | Why |
 |---|---|---|

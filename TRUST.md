@@ -3,7 +3,7 @@
 **Publisher:** Maziazi Labs
 **Applies to:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud)
 
-> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from §8's three non-claims, of which the third is §9 of the Privacy Policy, and the one write the Privacy Policy and the Terms of Service describe differently, which §5 marks.
+> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from §8's first two non-claims, and the one write the Privacy Policy and the Terms of Service describe differently, which §5 marks.
 >
 > | Field | Value |
 > |---|---|
@@ -12,9 +12,9 @@
 > | Privacy contact | maziazidev@gmail.com |
 > | Postal address | Maziazi Labs, Yogyakarta, Indonesia |
 > | Support hours | Monday to Friday, 08:00–17:00 WIB (UTC+7) |
-> | Response time for a support request | 2 business days for a normal request; 1 business day for a severity-1 issue (the product is unusable) |
+> | Response time for a support request (counted from the moment the request reaches us, in WIB) | 2 business days for a normal request; 1 business day for a severity-1 issue (the product is unusable) |
 >
-> The security and support contacts, the postal address, the hours and the response times above are the ones on the [Support page](SUPPORT.md); the privacy contact is §15 of the [Privacy Policy](PRIVACY.md). They are repeated here so that this page answers on its own. The response times are our commitment for a support request, counted from the moment the request reaches us, in WIB.
+> The security and support contacts, the postal address, the hours and the response times above are the ones on the [Support page](SUPPORT.md); the privacy contact is §15 of the [Privacy Policy](PRIVACY.md). They are repeated here so that this page answers on its own.
 
 ---
 
@@ -86,7 +86,7 @@ The database rows are the other way round — there is **no automatic expiry**: 
 
 ## 7. Reporting a vulnerability
 
-The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md), and in the table at the top of it — §1 carries the response times we give for a support request, §5 what we promise for a security report, and the table the security contact.
+The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md) — the table carries the security contact, §1 the response times, §3 what to include, and §5 what we promise for a security report.
 
 **The security contact is the one in the table above** — please write to that address directly, and do not open a public issue for the report.
 
@@ -97,6 +97,8 @@ Tell us, as far as you can:
 3. what you did, what you expected, what happened instead, and the impact you believe it has.
 
 We will acknowledge the report, tell you what we believe about it, and keep you informed until it is closed; and we will ask for a reasonable window to ship a fix before you disclose it publicly.
+
+The response times of §1 of the Support page are our commitment for a support request. A security report has no separate time of its own: §5 promises what is written above, and no clock.
 
 ## 8. What we do not claim
 

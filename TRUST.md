@@ -49,6 +49,8 @@ The detail is in §9 of the [Privacy Policy](PRIVACY.md) — this is its table, 
 | **The people who use the product** | The check, the reading guide, the radar, the brief and the panel | That is the product |
 | **Us** | The data that is in your site, **only to the extent we can reach it** | We are the publisher, not the host |
 
+The only way we can look at anything is if you, or your administrator, asks us to look at something specific in order to fix a problem — and that access is granted by you, for that purpose, in your site.
+
 We do not sell, rent or trade the data. We do not use it for advertising, and we do not use it to train any model of ours.
 
 ## 4. What the apps ask for
@@ -72,7 +74,8 @@ The detail is in §6, §7 and §10 of the [Privacy Policy](PRIVACY.md) and in §
 
 - **An unavailable check reports `unknown`, never a pass**, and never invents a result.
 - **The merge check reads one stored value and nothing else** — no model, no outside call, no database query — so the answer on the merge path is the same every time and cannot change because a network call failed.
-- **A destructive action takes two clicks**: a Lead proposes, then confirms (§6.4 of the [Terms of Service](TERMS.md)). The assign of a bug in Jira is performed with the presser's own permissions (§7 of the [Privacy Policy](PRIVACY.md)).
+- **A destructive action takes two clicks**: a Lead proposes, then confirms (§6.4 of the [Terms of Service](TERMS.md)).
+- **The assign of a bug in Jira is performed with the presser's own permissions** (§7 of the [Privacy Policy](PRIVACY.md)).
 - **Without an AI allowance, the AI part of the check reports `unknown` or `skipped`, with the reason** — the deterministic layer involves no model.
 
 ## 6. How long the data lives

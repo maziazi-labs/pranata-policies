@@ -3,7 +3,7 @@
 **Publisher:** Maziazi Labs
 **Applies to:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud)
 
-> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from §8's first two non-claims, and the one write the Terms of Service describes two ways, which §5 marks.
+> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, what happens when something is missing, how long the data lives, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not, apart from §8's first two non-claims.
 >
 > | Field | Value |
 > |---|---|
@@ -75,7 +75,7 @@ The detail is in §6, §7 and §10 of the [Privacy Policy](PRIVACY.md) and in §
 - **An unavailable check reports `unknown`, never a pass**, and never invents a result.
 - **The merge check reads one stored value and nothing else** — no model, no external call, no database — so the answer on the merge path is the same every time and cannot change because a network call failed.
 - **A destructive action takes two clicks**: a Lead proposes, then confirms (§10 of the [Privacy Policy](PRIVACY.md)).
-- **The assign of a bug in Jira is performed with the presser's own permissions** — §7 of the [Privacy Policy](PRIVACY.md) and §6.1 of the [Terms of Service](TERMS.md) both describe it as a write by the person who pressed the button. §6.4 of the Terms asks for two steps for every action that changes something visible to other people, so the assign is the one write the Terms describe two ways.
+- **The assign of a bug in Jira is performed with the presser's own permissions** — §7 of the [Privacy Policy](PRIVACY.md) and §6.1 of the [Terms of Service](TERMS.md) both describe it as a write by the person who pressed the button, and §6.1 confirms a proposal only for the two actions of the decision dialog. §6.4 of the Terms asks for two steps for every action that changes something visible to other people; the Terms describe the assign two ways, and this page does not reconcile them.
 - **Without an AI allowance, the AI part of the check reports `unknown` or `skipped`, with the reason** — the deterministic layer involves no model.
 
 ## 6. How long the data lives
@@ -92,7 +92,7 @@ The detail is in §1, §3 and §5 of the [Support page](SUPPORT.md), and in the 
 
 Tell us, as far as you can:
 
-1. which app (**Pranata** or **Pranata Bitbucket**), and its version;
+1. which app (**Pranata** or **Pranata Bitbucket**), and its version — the *Major version* on the app's page in the Atlassian developer console, and the version of the app in the *Manage apps* screen;
 2. the site — the Atlassian site URL or the Bitbucket workspace URL — **do not send passwords, tokens or app passwords**; we do not need them and we will not accept them;
 3. what you did, what you expected, what happened instead, and the impact you believe it has.
 

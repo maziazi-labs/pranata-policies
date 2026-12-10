@@ -5,15 +5,15 @@
 **Publisher:** Maziazi Labs ("we", "us", "the publisher")
 **Products covered:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud) — together, "Pranata", "the apps", "the product"
 
-> **Vendor details to fill in before publishing** — the only fields that need your information:
+> **Vendor details**
 >
 > | Field | Value |
 > |---|---|
 > | Legal entity | Maziazi Labs |
-> | Governing law | `[country / state]` |
-> | Courts / arbitration | `[venue]` |
-> | Support contact | `[support email]` |
-> | Postal address | `[postal address]` |
+> | Governing law | The laws of the Republic of Indonesia |
+> | Courts / arbitration | The courts of Jakarta, Indonesia |
+> | Support contact | mazis9651@gmail.com |
+> | Postal address | Maziazi Labs, Indonesia |
 
 ---
 
@@ -190,9 +190,9 @@ The apps depend on **Atlassian**: its runtime, its storage, its APIs, its AI fea
 
 ## 16. General
 
-**16.1 Governing law.** These terms are governed by the laws of `[country / state]`, without regard to its conflict-of-law rules.
+**16.1 Governing law.** These terms are governed by the laws of the Republic of Indonesia, without regard to its conflict-of-law rules.
 
-**16.2 Disputes.** The courts of `[venue]` have exclusive jurisdiction over any dispute arising out of these terms. **If you are a consumer, this does not take away rights you have under the mandatory law of your country of residence** — you may bring proceedings in the courts there.
+**16.2 Disputes.** The courts of Jakarta, Indonesia have exclusive jurisdiction over any dispute arising out of these terms. **If you are a consumer, this does not take away rights you have under the mandatory law of your country of residence** — you may bring proceedings in the courts there.
 
 **16.3 Notices.** Notices to us go to the support address in [SUPPORT.md](SUPPORT.md). Notices to you are given through the Atlassian console, the app's own surfaces, or the email address of your Atlassian account administrator.
 
@@ -213,7 +213,7 @@ The apps depend on **Atlassian**: its runtime, its storage, its APIs, its AI fea
 | | |
 |---|---|
 | Publisher | Maziazi Labs |
-| Support | `[support email]` |
-| Postal address | `[postal address]` |
+| Support | mazis9651@gmail.com |
+| Postal address | Maziazi Labs, Indonesia |
 
 Read the [Privacy Policy](PRIVACY.md) as well: it says what the apps read, what they store, and how long they keep it.

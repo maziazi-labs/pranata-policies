@@ -3,15 +3,15 @@
 **Publisher:** Maziazi Labs
 **Applies to:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud)
 
-> **Fields to fill in before publishing** — the support contact is what you paste into the console's *Customer support contact* field and into the Marketplace listing's *partner support information*, so it has to be an address you actually answer.
+> **Contact details** — the support contact is what you paste into the console's *Customer support contact* field and into the Marketplace listing's *partner support information*, so it has to be an address you actually answer.
 >
 > | Field | Value |
 > |---|---|
-> | Support email | `[support email]` |
-> | Security contact (for a vulnerability report) | `[security email]` |
-> | Postal address | `[postal address]` |
-> | Response time for a normal request | `[e.g. 2 business days]` |
-> | Response time for a severity-1 issue (the product is unusable) | `[e.g. 1 business day]` |
+> | Support email | mazis9651@gmail.com |
+> | Security contact (for a vulnerability report) | mazis9651@gmail.com |
+> | Postal address | Maziazi Labs, Indonesia |
+> | Response time for a normal request | 2 business days |
+> | Response time for a severity-1 issue (the product is unusable) | 1 business day |
 
 ---
 

@@ -5,15 +5,15 @@
 **Publisher:** Maziazi Labs ("we", "us")
 **Products covered:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud) — together, "Pranata", "the apps", "the product"
 
-> **Vendor details to fill in before publishing** — the fields below are the only ones that need your information:
+> **Vendor details**
 >
 > | Field | Value |
 > |---|---|
 > | Legal entity | Maziazi Labs |
-> | Support contact | `[support email]` |
-> | Privacy contact | `[privacy email]` |
-> | Postal address | `[postal address]` |
-> | Country of establishment | `[country]` |
+> | Support contact | mazis9651@gmail.com |
+> | Privacy contact | mazis9651@gmail.com |
+> | Postal address | Maziazi Labs, Indonesia |
+> | Country of establishment | Indonesia |
 
 ---
 
@@ -253,8 +253,8 @@ Pranata is a tool for software teams and is not directed at children. It process
 | | |
 |---|---|
 | Publisher | Maziazi Labs |
-| Support | `[support email]` |
-| Privacy requests | `[privacy email]` |
-| Postal address | `[postal address]` |
+| Support | mazis9651@gmail.com |
+| Privacy requests | mazis9651@gmail.com |
+| Postal address | Maziazi Labs, Indonesia |
 
 If you are not sure which app a question is about, ask us — we will answer either way.

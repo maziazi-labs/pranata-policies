@@ -12,8 +12,8 @@
 > | Legal entity | Maziazi Labs |
 > | Governing law | The laws of the Republic of Indonesia |
 > | Courts / arbitration | The courts of Jakarta, Indonesia |
-> | Support contact | mazis9651@gmail.com |
-> | Postal address | Maziazi Labs, Indonesia |
+> | Support contact | maziazidev@gmail.com |
+> | Postal address | Maziazi Labs, Jakarta, Indonesia |
 
 ---
 
@@ -213,7 +213,7 @@ The apps depend on **Atlassian**: its runtime, its storage, its APIs, its AI fea
 | | |
 |---|---|
 | Publisher | Maziazi Labs |
-| Support | mazis9651@gmail.com |
-| Postal address | Maziazi Labs, Indonesia |
+| Support | maziazidev@gmail.com |
+| Postal address | Maziazi Labs, Jakarta, Indonesia |
 
 Read the [Privacy Policy](PRIVACY.md) as well: it says what the apps read, what they store, and how long they keep it.

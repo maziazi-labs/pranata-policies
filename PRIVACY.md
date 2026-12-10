@@ -10,9 +10,9 @@
 > | Field | Value |
 > |---|---|
 > | Legal entity | Maziazi Labs |
-> | Support contact | mazis9651@gmail.com |
-> | Privacy contact | mazis9651@gmail.com |
-> | Postal address | Maziazi Labs, Indonesia |
+> | Support contact | maziazidev@gmail.com |
+> | Privacy contact | maziazidev@gmail.com |
+> | Postal address | Maziazi Labs, Jakarta, Indonesia |
 > | Country of establishment | Indonesia |
 
 ---
@@ -253,8 +253,8 @@ Pranata is a tool for software teams and is not directed at children. It process
 | | |
 |---|---|
 | Publisher | Maziazi Labs |
-| Support | mazis9651@gmail.com |
-| Privacy requests | mazis9651@gmail.com |
-| Postal address | Maziazi Labs, Indonesia |
+| Support | maziazidev@gmail.com |
+| Privacy requests | maziazidev@gmail.com |
+| Postal address | Maziazi Labs, Jakarta, Indonesia |
 
 If you are not sure which app a question is about, ask us — we will answer either way.

@@ -7,11 +7,12 @@
 >
 > | Field | Value |
 > |---|---|
-> | Support email | mazis9651@gmail.com |
-> | Security contact (for a vulnerability report) | mazis9651@gmail.com |
-> | Postal address | Maziazi Labs, Indonesia |
+> | Support email | maziazidev@gmail.com |
+> | Security contact (for a vulnerability report) | maziazidev@gmail.com |
+> | Postal address | Maziazi Labs, Jakarta, Indonesia |
 > | Response time for a normal request | 2 business days |
 > | Response time for a severity-1 issue (the product is unusable) | 1 business day |
+> | Support hours | Monday to Friday, 08:00–17:00 WIB (UTC+7) |
 
 ---
 
@@ -27,6 +28,8 @@
 | A feature request | The support email above — we read all of them |
 
 **We answer in English.** If you write in another language, we will answer in English unless one of us can do better.
+
+**When we answer.** Our support hours are **Monday to Friday, 08:00–17:00 WIB (UTC+7)**. A request that arrives outside those hours is answered on the next working day. A normal request is answered **within 2 business days**; an issue in which the product cannot be used at all is answered **within 1 business day**. The response times are counted from the moment the request reaches us, in WIB.
 
 ---
 

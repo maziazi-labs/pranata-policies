@@ -66,7 +66,7 @@ The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather
 
 ## 7. Reporting a vulnerability
 
-**maziazidev@gmail.com** — please write to it directly; it is the security contact of the support page.
+**maziazidev@gmail.com** — please write to it directly, and do not open a public issue for it; it is the security contact of the support page.
 
 Tell us, as far as you can:
 
@@ -75,7 +75,7 @@ Tell us, as far as you can:
 3. what you did, what you expected, and what happened instead;
 4. whether anyone else already knows, and whether the data is still there.
 
-We answer a report **within 2 business days**, and an issue in which the product cannot be used at all **within 1 business day**, on the same terms as any other support request in [SUPPORT.md](SUPPORT.md). We will acknowledge the report, tell you what we believe about it, and keep you informed until it is closed; and we will ask for a reasonable window to ship a fix before you disclose it publicly.
+We answer a report **within 2 business days**, and a severity-1 issue — an issue in which the product cannot be used at all — **within 1 business day**, on the same terms as any other support request in [SUPPORT.md](SUPPORT.md). We will acknowledge the report, tell you what we believe about it, and keep you informed until it is closed; and we will ask for a reasonable window to ship a fix before you disclose it publicly.
 
 ## 8. What we do not claim
 
@@ -83,7 +83,7 @@ Honesty here is worth more than a badge:
 
 - **We do not hold a SOC 2 report, an ISO 27001 certificate or a penetration-test report.** We are a small publisher and we do not claim certifications we have not been audited for. The controls that actually carry this product are Atlassian's, because the product runs inside Atlassian.
 - **We have no bug-bounty programme.** There is no scope, no reward table and no legal safe harbour we could offer today. We read a good report as carefully as we would read a bounty report, and we will not threaten anyone who reports one.
-- **We hold no copy of your data and no standing access to your site.** We can look at something specific only when you or your administrator ask us to, for that purpose — and we export the records we hold in a readable form when you ask for them. The records themselves are derived from your own source data, so the correction of them happens in your site.
+- **We keep no copy of your data.** We can look at something specific only when you or your administrator ask us to, for that purpose — and we export the records we hold in a readable form when you ask for them. The records themselves are derived from your own source data, so the correction of them happens in your site.
 
 ## 9. The documents behind this page
 

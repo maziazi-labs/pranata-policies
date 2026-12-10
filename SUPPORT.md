@@ -9,7 +9,7 @@
 > |---|---|
 > | Support email | maziazidev@gmail.com |
 > | Security contact (for a vulnerability report) | maziazidev@gmail.com |
-> | Postal address | Maziazi Labs, Jakarta, Indonesia |
+> | Postal address | Maziazi Labs, Yogyakarta, Indonesia |
 > | Response time for a normal request | 2 business days |
 > | Response time for a severity-1 issue (the product is unusable) | 1 business day |
 > | Support hours | Monday to Friday, 08:00–17:00 WIB (UTC+7) |

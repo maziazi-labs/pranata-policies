@@ -3,7 +3,7 @@
 **Publisher:** Maziazi Labs
 **Applies to:** **Pranata** (the Atlassian site app for Jira and Confluence) and **Pranata Bitbucket** (the Atlassian app for Bitbucket Cloud)
 
-> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md) and the [Terms of Service](TERMS.md); this page never says anything the two of them do not.
+> **What this page is.** It is the short answer to the questions a customer, a security reviewer or a Marketplace reviewer asks first: where does the code run, where does the data live, who else can see it, what does the app ask for, and how do I report a problem. The long answers are in the [Privacy Policy](PRIVACY.md), the [Terms of Service](TERMS.md) and the [Support page](SUPPORT.md); this page never says anything the three of them do not.
 >
 > | Field | Value |
 > |---|---|
@@ -49,24 +49,24 @@ We do not sell, rent or trade the data. We do not use it for advertising, and we
 | App | What it asks for | What it does not have |
 |---|---|---|
 | **Pranata Bitbucket** | Bitbucket scopes, the merge check, the Rovo agent and the MCP tools | Any Jira scope — it cannot read your Jira |
-| **Pranata** | Jira and Confluence scopes, the Teamwork Graph scopes, the Rovo agent and the MCP tool | Any Bitbucket scope — it cannot read your pull requests |
+| **Pranata** | Jira and Confluence scopes, the Teamwork Graph scopes and the MCP tool | Any Bitbucket scope — it cannot read your pull requests |
 
-The Teamwork Graph scopes (`read:graph:issue:jira`, `read:graph:team:atlassian`) are granular and need an **Org Admin's** approval. If they are declined, the app falls back to the Jira REST API and says, in the answer, where the data came from.
+The Teamwork Graph scopes (`read:graph:issue:jira`, `read:graph:team:atlassian`) are the two the site app holds on top of the Jira and Confluence ones. When they are not granted, or when the graph is unavailable, the app **falls back to reading Jira directly** and **says so in its answer** — it never pretends the answer came from the graph.
 
 ## 5. How the product behaves when something is missing
 
-- **An unavailable check reports `unknown`, never a pass**, and never blocks a merge.
+- **An unavailable check reports `unknown`, never a pass**, and never invents a result.
 - **The merge check reads one stored value and nothing else** — no model, no outside call, no query — so the answer on the merge path is the same every time and cannot change because a network call failed.
 - **A destructive action takes two clicks**: a Lead first proposes, then confirms.
-- **Without an AI allowance, the AI part of the check reports `unknown`** while the deterministic part and the merge gate keep working.
+- **Without an AI allowance, the AI part of the check reports `unknown`** — the deterministic layer involves no model, and the merge check keeps reading the one stored value it always reads.
 
 ## 6. How long the data lives
 
-The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather than reassuring: the rows of the apps **do not expire by themselves**, and a request to make them go away is answered by the privacy contact in §11 of that policy. The two apps keep their rows in **two separate databases** — one each — and neither can reach the other's.
+The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather than reassuring: the rows of the apps **do not expire by themselves**, and a request to make them go away is answered by the privacy contact of §15 of that policy — the right itself is described in §11. The two apps keep their rows in **two separate databases** — one each — and neither can reach the other's.
 
 ## 7. Reporting a vulnerability
 
-**maziazidev@gmail.com** — please write to it directly, and do not open a public issue for it.
+**maziazidev@gmail.com** — please write to it directly; it is the security contact of the support page.
 
 Tell us, as far as you can:
 
@@ -75,7 +75,7 @@ Tell us, as far as you can:
 3. what you did, what you expected, and what happened instead;
 4. whether anyone else already knows, and whether the data is still there.
 
-We answer a report **within 2 business days**, and a severity-1 report — one where the product can be used by an attacker — **within 1 business day**, on the same terms as any other support request in [SUPPORT.md](SUPPORT.md). We will tell you what we think it is, what we are doing about it, and — if it matters to you — before we publish a fix, unless doing so would put another site at risk.
+We answer a report **within 2 business days**, and an issue in which the product cannot be used at all **within 1 business day**, on the same terms as any other support request in [SUPPORT.md](SUPPORT.md). We will acknowledge the report, tell you what we believe about it, and keep you informed until it is closed; and we will ask for a reasonable window to ship a fix before you disclose it publicly.
 
 ## 8. What we do not claim
 
@@ -83,7 +83,7 @@ Honesty here is worth more than a badge:
 
 - **We do not hold a SOC 2 report, an ISO 27001 certificate or a penetration-test report.** We are a small publisher and we do not claim certifications we have not been audited for. The controls that actually carry this product are Atlassian's, because the product runs inside Atlassian.
 - **We have no bug-bounty programme.** There is no scope, no reward table and no legal safe harbour we could offer today. We read a good report as carefully as we would read a bounty report, and we will not threaten anyone who reports one.
-- **We cannot see your data.** We cannot audit it, cannot export it, and cannot correct it for you — only your site administrator can.
+- **We hold no copy of your data and no standing access to your site.** We can look at something specific only when you or your administrator ask us to, for that purpose — and we export the records we hold in a readable form when you ask for them. The records themselves are derived from your own source data, so the correction of them happens in your site.
 
 ## 9. The documents behind this page
 

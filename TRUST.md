@@ -72,12 +72,12 @@ The detail is in §6, §7 and §10 of the [Privacy Policy](PRIVACY.md) and in §
 
 - **An unavailable check reports `unknown`, never a pass**, and never invents a result.
 - **The merge check reads one stored value and nothing else** — no model, no outside call, no database query — so the answer on the merge path is the same every time and cannot change because a network call failed.
-- **A destructive action takes two clicks**: a Lead proposes, then confirms. What the app writes to Jira is written by the person who presses the button, with their own permissions (§7 of the [Privacy Policy](PRIVACY.md)).
+- **A destructive action takes two clicks**: a Lead proposes, then confirms (§6.4 of the [Terms of Service](TERMS.md)). The assign of a bug in Jira is performed with the presser's own permissions (§7 of the [Privacy Policy](PRIVACY.md)).
 - **Without an AI allowance, the AI part of the check reports `unknown` or `skipped`, with the reason** — the deterministic layer involves no model.
 
 ## 6. How long the data lives
 
-The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather than reassuring. The caches and the index of open pull requests expire on their own, and the state, the files and the reminders of one pull request live until that pull request is merged or declined. §8 carries the full table, with the period of every record.
+The detail is in §8 of the [Privacy Policy](PRIVACY.md), and it is exact rather than reassuring. The cached AI answers and the cached reading guides expire after **7 days**, the index of open pull requests after **30 days**, and the state, the files and the reminders of one pull request live until that pull request is merged or declined. §8 carries the full table, with the period of every record.
 
 The database rows are the other way round — they **do not expire by themselves**. Two paths make them go: **uninstalling the app**, which removes its storage from the site, and **asking us**, if you want the rows gone but the app to stay — we delete the rows of a pull request, of a repository, or of the whole installation.
 
@@ -97,7 +97,7 @@ We will acknowledge the report, tell you what we believe about it, and keep you 
 
 ## 8. What we do not claim
 
-Three plain non-claims:
+Three plain non-claims, repeated here so that this page answers on its own:
 
 - **We have not been audited.** We hold no SOC 2 report, no ISO 27001 certificate and no penetration-test report, and we claim no certification we have not been audited for.
 - **We have no bug-bounty programme.** There is no scope, no reward table and no legal safe harbour we could offer today. A report is still read and answered the way §7 describes.

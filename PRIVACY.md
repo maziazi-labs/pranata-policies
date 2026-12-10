@@ -108,12 +108,12 @@ The two `{hash}` values are SHA-256 hashes of the **filtered diff** and of the *
 
 | Table | What it holds | How long it lives |
 |---|---|---|
-| `pr_ownership` | One row per merged pull request: the pull request key, **the Bitbucket account id of its author**, **the account id of the first person who approved it**, the Jira ticket keys found in the title or description, the moment it was merged, and the pull request title | **Until you ask us to delete it, or you uninstall the app** — see §8 |
+| `pr_ownership` | One row per merged pull request: the pull request key, **the Bitbucket account id of its author**, **the account id of one approver** — the first approver the platform lists, never the author, and only when somebody approved, the Jira ticket keys found in the title or description, the moment it was merged, and the pull request title | **Until you ask us to delete it, or you uninstall the app** — see §8 |
 | `pr_ownership_file` | The paths each merged pull request touched, and the module they belong to | Same |
 | `delivery_event` | The decision log: the type of each decision, when it happened, and a short detail (for example "3 files were blamed") | Same |
 | `file_bug_history` | How many times each file has been blamed, and when it was last blamed | Same |
 
-**The two apps write to their own tables.** The pull request app writes the ownership tables; the site app writes the decision log and the blame history. Neither can read the other's database — that separation is a platform constraint, and it is also why the bug-attribution ranking does not reach back into the pull request app's database today.
+**The two apps write to their own tables.** The pull request app writes the ownership tables **and its own entries in the decision log** — a merge, and the warning of an overlap found while it merges. The site app writes the blame history **and its own entries in the decision log** — the attribution of a bug. Each app writes into **its own** database, and neither can read the other's — that separation is a platform constraint, and it is also why the bug-attribution ranking does not reach back into the pull request app's database today.
 
 ### 5.3 What is *not* stored
 
